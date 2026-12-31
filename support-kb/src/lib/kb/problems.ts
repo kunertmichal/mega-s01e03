@@ -1,34 +1,15 @@
-// Problems hiding inside merged ticket #4471. Pages explain them; this file counts them.
+// Problems hiding inside merged ticket #4471. Counts follow the kb export:
+// causes.ts for parser/hint, desk-notes.json for the reports the desk read as a one-day move.
 
 import { causeOf, uniqueById, type Cause, type Report, type Tenant } from '#lib/kb/causes';
+import notes from '#lib/data/desk-notes.json';
 
-export type Problem = Cause | 'one-day' | 'timezone' | 'invite-before';
+export type Problem = Cause | 'one-day';
 
-export const PROBLEMS: readonly Problem[] = ['parser', 'hint', 'one-day', 'timezone', 'invite-before'];
+const ONE_DAY = new Set(notes.oneDayMove);
 
-const MONTHS: Record<string, number> = {
-  january: 1, february: 2, march: 3, april: 4, may: 5, june: 6,
-  july: 7, august: 8, september: 9, october: 10, november: 11, december: 12,
-};
-
-const DATE = /(?:(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+)?(\d{1,2})\s+(January|February|March|April|May|June|July|August|September|October|November|December)/gi;
-
-function datesIn(body: string): { day: number; month: number }[] {
-  return [...body.matchAll(DATE)].map((m) => ({ day: Number(m[1]), month: MONTHS[m[2].toLowerCase()] }));
-}
-
-// A report's problem comes from the tenant and the channel (causes.ts), unless the body
-// shows a different failure: one calendar day, two local days, or an invite before the booking.
-export function problemOf(r: Pick<Report, 'channel' | 'body'>, t: Tenant | undefined): Problem | null {
-  const body = r.body.toLowerCase();
-  if (body.includes('lisbon') && body.includes('toronto')) return 'timezone';
-  if (body.includes('arrived before i made the booking')) return 'invite-before';
-  if (body.includes('one day off')) return 'one-day';
-  const dates = datesIn(r.body);
-  if (dates.length === 1 && body.includes('showed as monday')) return 'one-day';
-  if (dates.length >= 2 && dates[0].month === dates[1].month && Math.abs(dates[0].day - dates[1].day) === 1) {
-    return 'one-day';
-  }
+export function problemOf(r: Pick<Report, 'id' | 'channel'>, t: Tenant | undefined): Problem | null {
+  if (ONE_DAY.has(r.id)) return 'one-day';
   return causeOf(r, t);
 }
 
