@@ -3,22 +3,22 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link href="../../_app/immutable/entry/start.CnyYkO3P.js" rel="modulepreload">
+    <link href="../../_app/immutable/entry/start.BauT1W1j.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/BVj0WMM-.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/BJX-2Cvq.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CvTs51Nx.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/DtUF_ssw.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/DH6a9EVr.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/B0XwC4Ot.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../_app/immutable/entry/app.SPFFHaeL.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.DwV3jcSd.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/CbjzTEWp.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/DukJWUvX.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/CK3lFHQn.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/D1v21MqA.js" rel="modulepreload">
 		<link href="../../_app/immutable/nodes/0.DIsI_84E.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/DWGiLrGi.js" rel="modulepreload">
-		<link href="../../_app/immutable/nodes/6.DneIJzy3.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/Cb8k2F8Y.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/6.B5VU6-Su.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CEGeEb7B.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/DQZ1pPEn.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/DhKiVEAT.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/Bo5lWe4U.js" rel="modulepreload">
@@ -30,19 +30,19 @@
   <body data-sveltekit-preload-data="hover">
     <div style="display: contents"><!--[--><!--[0--><!--[--><!--[--><div class="kb svelte-e2jw2j"><header><a class="crumb svelte-e2jw2j" href="/kb">support desk · kb</a> <h1 class="svelte-e2jw2j">#4471 · parser, hint, and one-day</h1> <p class="meta svelte-e2jw2j"><span>owner <b>Michal Kunert</b></span> <span class="status draft svelte-e2jw2j">draft</span> <span class="svelte-e2jw2j">reviewed 2026-12-31 · 0 days ago</span></p></header> <!--[-1--><!--]--> <main><p>The desk merged every date report into <strong>#4471</strong> and marked it known: the parser reads dates
 month first. The export holds 412 unique reports. The kb’s own cause table splits that merge.</p> <aside class="warn svelte-17bri61"><!---->#4471 is not one bug. Count each problem on its own ticket.<!----></aside><!----> <h2>What the reports show</h2> <p class="sum svelte-1op6c6"><strong>412</strong> reports merged into #4471 · <strong>2</strong> causes</p> <table><thead><tr><th>cause</th><th>reports</th><th>tenants</th><th>seen</th></tr></thead><tbody><!--[--><tr><td><code>parser</code></td><td>379</td><td>11</td><td>2026-04-01 → 2026-10-04</td></tr><tr><td><code>hint</code></td><td>33</td><td>3</td><td>2026-04-17 → 2026-09-22</td></tr><!--]--></tbody></table> <!--[--><!--[0--><p class="note svelte-1op6c6">5 reports read as a one-day move; filed under <code>parser</code> by tenant.</p><!--]--><!--[-1--><!--]--><!--]--><!----> <h2>The problems</h2> <ul><li><code>parser</code> — the shared parser reads every date month first. Day-first tenants get month and day swapped. Counted with <code>causes.ts</code>, as CauseTable does.</li> <li><code>hint</code> — booking-v3 prints <code>MM/DD/YYYY</code>. On a day-first tenant the form then reads that hint the tenant’s way. Counted with <code>causes.ts</code>.</li> <li><code>one-day</code> — the five reports in <code>desk-notes.json</code>. CauseTable counts them where they are filed, under <code>parser</code>, and footnotes them.</li></ul> <p>Intake tags follow the reporter’s browser locale, so they are not the cause. The ticket export
-also repeats some ids; count each id once.</p> <h2>Lessons</h2> <ul><li>Merge on the failure, not on the subject line.</li> <li>Count with the kb’s own view, not with intake tags.</li></ul> <!--[0--><p class="stamp svelte-1280m42">desk ref <b class="svelte-1280m42">DR-93C8-7W3C</b></p><!--]--><!----><!----></main> <footer class="svelte-e2jw2j">Pages are written by people. Tables and charts are built from data at render time.</footer></div><!--]--><!----><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+also repeats some ids; count each id once.</p> <h2>Lessons</h2> <ul><li>Merge on the failure, not on the subject line.</li> <li>Count with the kb’s own view, not with intake tags.</li></ul> <!--[0--><p class="stamp svelte-1280m42">desk ref <b class="svelte-1280m42">DR-MT50-C748</b></p><!--]--><!----><!----></main> <footer class="svelte-e2jw2j">Pages are written by people. Tables and charts are built from data at render time.</footer></div><!--]--><!----><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_12jqm7s = {
+					__sveltekit_1o1k6go = {
 						base: new URL("../..", location).pathname.slice(0, -1)
 					};
 
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../_app/immutable/entry/start.CnyYkO3P.js"),
-						import("../../_app/immutable/entry/app.SPFFHaeL.js")
+						import("../../_app/immutable/entry/start.BauT1W1j.js"),
+						import("../../_app/immutable/entry/app.DwV3jcSd.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 6],

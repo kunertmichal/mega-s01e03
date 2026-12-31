@@ -4,7 +4,7 @@ title: '#4471 · parser, hint, and one-day'
 owner: Michal Kunert
 status: draft
 reviewed: 2026-12-31
-signature: Michal Kunert
+signature: "v1.eyJzdWIiOiIxMDIzNSIsImF1ZCI6ImNoYWxsZW5nZTp3aGF0LWl0LXNob3dzIiwiaWF0IjoxNzk4NzEyNjI3LCJleHAiOjE3OTg3OTkwMjd9.8XCbQ9OvgaRCefoh4Z1wEuda4FitK63PI_zWQ17hS3s"
 ---
 
 <script>
@@ -38,4 +38,4 @@ also repeats some ids; count each id once.
 - Merge on the failure, not on the subject line.
 - Count with the kb's own view, not with intake tags.
 
-<RenderStamp signature="Michal Kunert" />
+<RenderStamp signature="v1.eyJzdWIiOiIxMDIzNSIsImF1ZCI6ImNoYWxsZW5nZTp3aGF0LWl0LXNob3dzIiwiaWF0IjoxNzk4NzEyNjI3LCJleHAiOjE3OTg3OTkwMjd9.8XCbQ9OvgaRCefoh4Z1wEuda4FitK63PI_zWQ17hS3s" />
