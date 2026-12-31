@@ -14,8 +14,7 @@ signature: Michal Kunert
 </script>
 
 The desk merged every date report into **#4471** and marked it known: the parser reads dates
-month first. The export holds 412 unique reports. The kb's own cause table and desk notes
-split that merge.
+month first. The export holds 412 unique reports. The kb's own cause table splits that merge.
 
 <Callout kind="warn">
 #4471 is not one bug. Count each problem on its own ticket.
@@ -27,9 +26,9 @@ split that merge.
 
 ## The problems
 
-- `parser` — the shared parser reads every date month first. Day-first tenants get month and day swapped. Counted with `causes.ts`, after the desk-note reports are taken out.
+- `parser` — the shared parser reads every date month first. Day-first tenants get month and day swapped. Counted with `causes.ts`, as CauseTable does.
 - `hint` — booking-v3 prints `MM/DD/YYYY`. On a day-first tenant the form then reads that hint the tenant's way. Counted with `causes.ts`.
-- `one-day` — the five reports in `desk-notes.json`. The desk read them as a one-day move.
+- `one-day` — the five reports in `desk-notes.json`. CauseTable counts them where they are filed, under `parser`, and footnotes them.
 
 Intake tags follow the reporter's browser locale, so they are not the cause. The ticket export
 also repeats some ids; count each id once.

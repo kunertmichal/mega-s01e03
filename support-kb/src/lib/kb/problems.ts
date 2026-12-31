@@ -9,8 +9,12 @@ export type Problem = Cause | 'one-day';
 const ONE_DAY = new Set(notes.oneDayMove);
 
 export function problemOf(r: Pick<Report, 'id' | 'channel'>, t: Tenant | undefined): Problem | null {
-  if (ONE_DAY.has(r.id)) return 'one-day';
+  // Desk notes are counted where they are filed (causes.ts / CauseTable), and also listed as one-day.
   return causeOf(r, t);
+}
+
+export function oneDayReports(reports: Report[]): Report[] {
+  return uniqueById(reports).filter((r) => r.mergedInto === 4471 && ONE_DAY.has(r.id));
 }
 
 export type ProblemGroup = {
