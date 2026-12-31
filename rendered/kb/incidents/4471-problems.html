@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="../../_app/immutable/entry/start.ColJwls3.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BVj0WMM-.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/B-EhV4K5.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DtUF_ssw.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DH6a9EVr.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/B0XwC4Ot.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.DiTRLcuX.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CbjzTEWp.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DukJWUvX.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CK3lFHQn.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/D1v21MqA.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.DIsI_84E.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DWGiLrGi.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/6.DTGHHaa8.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CkMoTx5g.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DQZ1pPEn.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DhKiVEAT.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CLydZVif.js" rel="modulepreload">
+		<!--e2jw2j--><!----><title>#4471 · five problems, not one · support kb</title>
+		<link href="../../_app/immutable/assets/runbook.Bf-70N6e.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/Callout.yLErXQDM.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/6.Co0J4Uhy.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><!--[--><div class="kb svelte-e2jw2j"><header><a class="crumb svelte-e2jw2j" href="/kb">support desk · kb</a> <h1 class="svelte-e2jw2j">#4471 · five problems, not one</h1> <p class="meta svelte-e2jw2j"><span>owner <b>Michal Kunert</b></span> <span class="status draft svelte-e2jw2j">draft</span> <span class="svelte-e2jw2j">reviewed 2026-12-31 · 0 days ago</span></p></header> <!--[-1--><!--]--> <main><p>The desk merged every date report into <strong>#4471</strong> and marked it known: the parser reads dates
+month first. The export holds 412 unique reports. Subject-line merge hid more than one failure.</p> <aside class="warn svelte-17bri61"><!---->#4471 is not one bug. Count each problem on its own ticket.<!----></aside><!----> <h2>What the reports show</h2> <p class="sum svelte-1op6c6"><strong>412</strong> unique reports merged into #4471 · <strong>5</strong> problems</p> <table><thead><tr><th>problem</th><th>reports</th><th>tenants</th><th>seen</th></tr></thead><tbody><!--[--><tr><td><code>parser</code></td><td>374</td><td>11</td><td>2026-04-01 → 2026-10-04</td></tr><tr><td><code>hint</code></td><td>33</td><td>3</td><td>2026-04-17 → 2026-09-22</td></tr><tr><td><code>one-day</code></td><td>3</td><td>3</td><td>2026-04-02 → 2026-10-04</td></tr><tr><td><code>invite-before</code></td><td>1</td><td>1</td><td>2026-04-20 → 2026-04-20</td></tr><tr><td><code>timezone</code></td><td>1</td><td>1</td><td>2026-06-12 → 2026-06-12</td></tr><!--]--></tbody></table><!----> <h2>The five problems</h2> <ul><li><code>parser</code> — the shared parser reads every date month first. Day-first tenants get month and day swapped.</li> <li><code>hint</code> — booking-v3 prints <code>MM/DD/YYYY</code>. On a day-first tenant the form then reads that hint the tenant’s way. Same swapped dates, different bug. App and email reports from those tenants stay with <code>parser</code>.</li> <li><code>one-day</code> — the booking lands one calendar day off. Not a month/day swap.</li> <li><code>timezone</code> — the same meeting shows on two local days.</li> <li><code>invite-before</code> — the invite arrived before the booking was made.</li></ul> <p>Intake tags follow the reporter’s browser locale, so they are not the cause. The ticket export
+also repeats some ids; count each id once.</p> <h2>Lessons</h2> <ul><li>Merge on the failure, not on the subject line.</li> <li>A known ticket can still hide reports that the first fix will not close.</li></ul> <!--[0--><p class="stamp svelte-1280m42">desk ref <b class="svelte-1280m42">DR-93C8-7W3C</b></p><!--]--><!----><!----></main> <footer class="svelte-e2jw2j">Pages are written by people. Tables and charts are built from data at render time.</footer></div><!--]--><!----><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_vey2fn = {
+						base: new URL("../..", location).pathname.slice(0, -1)
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../_app/immutable/entry/start.ColJwls3.js"),
+						import("../../_app/immutable/entry/app.DiTRLcuX.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 6],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>

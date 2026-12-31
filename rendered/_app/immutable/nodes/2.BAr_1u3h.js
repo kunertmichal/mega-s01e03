@@ -1,0 +1,1 @@
+import{R as t}from"../chunks/-UyI9lYi.js";import"../chunks/B0XwC4Ot.js";function o(e,r){throw new t(e,r.toString())}const n=!0;function i(){o(307,"/kb")}const l=Object.freeze(Object.defineProperty({__proto__:null,load:i,prerender:n},Symbol.toStringTag,{value:"Module"}));export{l as universal};
